@@ -1,0 +1,22 @@
+@model List<WebApplication3.ViewComponents.CategoryItem>
+
+<section class="education-adults">
+    <div class="container">
+        <h2 class="section-title">Böyüklər üçün təhsil</h2>
+        
+        <div class="category-grid">
+            @foreach (var item in Model)
+            {
+                <div class="category-card">
+                    <div class="card-content">
+                        <h3>@item.Title</h3>
+                        <span>@item.Count</span>
+                    </div>
+                    <div class="card-image">
+                        <img src="@item.ImagePath" alt="@item.Title" />
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

@@ -1,0 +1,130 @@
+<section class="about-stats">
+    <div class="container">
+        <div class="stats-header">
+            <h2>Bizi niyə seçirlər?</h2>
+            <p>
+                STEP IT Akademiyası 1999-cu ildən IT sənayesinin yeni formalaşmağa və populyarlıq qazanmağa 
+                başladığı dövrdən fəaliyyət göstərir. O dövrdən etibarən biz ilk proqramçıları, veb-dizaynerləri 
+                və digər IT mütəxəssislərini yetişdiririk. Hazırda isə tələbələrə işəgötürənlərin və müasir 
+                biznesin tələb etdiyi praktiki bacarıqları təqdim edirik.
+            </p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="stat-value">25</span>
+                <span class="stat-label">Ölkə</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value">116</span>
+                <span class="stat-label">Filial</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value">68000</span>
+                <span class="stat-label">Tələbə</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value">2900</span>
+                <span class="stat-label">Müəllim</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value">267000</span>
+                <span class="stat-label">Məzun</span>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <div class="video-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/watch?v=pxPYaVOMqlY" 
+                    title="Tour of branches - IT Step Academy" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .about-stats {
+        background-color: #f9f9f9;
+        padding: 60px 20px;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .about-stats .container {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .stats-header h2 {
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #000;
+    }
+
+    .stats-header p {
+        color: #666;
+        line-height: 1.6;
+        font-size: 0.95rem;
+        margin-bottom: 50px;
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .stats-grid {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .stat-box {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .stat-value {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #000;
+    }
+
+    .stat-label {
+        color: #888;
+        font-size: 0.9rem;
+    }
+
+    .video-container {
+        width: 100%;
+        max-width: 850px;
+        margin: 0 auto;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+
+    .video-wrapper {
+        position: relative;
+        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+        height: 0;
+    }
+
+    .video-wrapper iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+    
+</style>

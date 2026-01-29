@@ -1,0 +1,26 @@
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - IT Academy</title>
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <partial name="_HeaderPartialView"></partial>
+    
+
+    <main class="content">
+        @RenderBody()
+    </main>
+
+   <partial name="_FooterPartialView"></partial>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

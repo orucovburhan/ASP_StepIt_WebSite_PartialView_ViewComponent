@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<partial name="_GeneralInformationPartialView"></partial>
+
+
+@await Component.InvokeAsync("EducationForAdults")
+@await Component.InvokeAsync("CompaniesWorked")
+
+<partial name="_WhyChoosingUsPartialView"></partial>
+
+
+<section class="cta">
+    <div class="container">
+        <h2>Start Learning Today</h2>
+        <p>Join hundreds of students building IT careers.</p>
+        <a asp-controller="Account" asp-action="Register" class="btn-primary">
+            Join Now
+        </a>
+    </div>
+</section>
